@@ -488,10 +488,8 @@ function releasedMouse() {
 			if (untrackerID == -1) {
 				untrackerID = setInterval(untrackMouse, 20);
 			}
-			spineData.state.clearTrack(1);
-			let eyetracking = spineData.state.setAnimation(1, 'LookEnd_01_M', false);
-			eyetracking.mixDuration = 0;
-			spineData.state.addEmptyAnimation(1, 0.5, 0);
+			spineData.state.setEmptyAnimation(1, 0.5);
+			spineData.state.setEmptyAnimation(2, 0.5);
 			break;
 		default:
 	}
